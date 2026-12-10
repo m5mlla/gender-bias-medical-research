@@ -111,20 +111,16 @@ def study_row(study: dict, drug: str) -> dict:
 
 def collect(drug: dict, year_from: int, year_to: int, run: str) -> None:
     name = drug["name"]
-    params = {
-        "query.intr": drug["ct_term"],
-        "filter.advanced": f"AREA[StartDate]RANGE[{year_from}-01-01,{year_to}-12-31]",
-        "aggregateFilters": "results:with",
-        "pageSize": 100,
-        "countTotal": "true",
-        "format": "json",
-    }
+    # Nur nach dem Wirkstoff suchen; Zeitraum und "mit Ergebnissen" werden
+    # danach lokal gefiltert (robuster als die Filter-Syntax der API).
+    params = {"query.intr": drug["ct_term"], "pageSize": 200, "countTotal": "true", "format": "json"}
     studies, token, total = [], None, "?"
     while True:
         if token:
             params["pageToken"] = token
         r = requests.get(API, params=params, timeout=60)
-        r.raise_for_status()
+        if not r.ok:
+            raise SystemExit(f"ClinicalTrials.gov-Fehler {r.status_code}: {r.text[:500]}\nURL: {r.url}")
         data = r.json()
         studies.extend(data.get("studies", []))
         total = data.get("totalCount", total)
@@ -135,7 +131,15 @@ def collect(drug: dict, year_from: int, year_to: int, run: str) -> None:
         time.sleep(0.5)
 
     write_json(RAW_DIR / "clinicaltrials" / f"{name}_{run}.json", studies)
-    rows = [study_row(s, name) for s in studies]
+
+    def in_scope(s: dict) -> bool:
+        start = _get(s, "protocolSection", "statusModule", "startDateStruct", "date", default="")
+        year = _to_int(start[:4]) if start else None
+        return bool(s.get("hasResults")) and year is not None and year_from <= year <= year_to
+
+    selected = [s for s in studies if in_scope(s)]
+    print(f"  davon mit Ergebnissen und Studienbeginn {year_from}–{year_to}: {len(selected)}")
+    rows = [study_row(s, name) for s in selected]
     write_csv(PROCESSED_DIR / f"clinicaltrials_{name}_{run}.csv", rows, FIELDS)
 
     rep = [r for r in rows if r["sex_reported"]]
