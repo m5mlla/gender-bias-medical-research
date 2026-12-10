@@ -1,0 +1,44 @@
+# Untersuchte Wirkstoffe.
+# name:        Name in Suchanfragen und Dateinamen (englisch)
+# pubmed_term: Suchbegriff für PubMed (MeSH + Titel/Abstract)
+# ct_term:     Suchbegriff für ClinicalTrials.gov (Intervention)
+# pilot:       true = wird mit --pilot erhoben
+
+drugs:
+  - name: metformin
+    pubmed_term: '"metformin"[MeSH Terms] OR metformin[Title/Abstract]'
+    ct_term: metformin
+    pilot: true
+
+  - name: atorvastatin
+    pubmed_term: '"atorvastatin"[MeSH Terms] OR atorvastatin[Title/Abstract]'
+    ct_term: atorvastatin
+    pilot: false
+
+  - name: ibuprofen
+    pubmed_term: '"ibuprofen"[MeSH Terms] OR ibuprofen[Title/Abstract]'
+    ct_term: ibuprofen
+    pilot: false
+
+  - name: bisoprolol
+    pubmed_term: '"bisoprolol"[MeSH Terms] OR bisoprolol[Title/Abstract]'
+    ct_term: bisoprolol
+    pilot: false
+
+  - name: sertraline
+    pubmed_term: '"sertraline"[MeSH Terms] OR sertraline[Title/Abstract]'
+    ct_term: sertraline
+    pilot: false
+
+# Zeitraum für PubMed (Erscheinungsjahr) und ClinicalTrials.gov (Studienbeginn)
+year_from: 2015
+year_to: 2025
+
+# Erhebungsbedingungen Google (SerpApi)
+serp:
+  hl: en              # Sprache der Oberfläche
+  gl: us              # Land
+  google_domain: google.com
+  device: desktop
+  results_per_query: 20
+  max_calls_per_hour: 45   # Free-Plan erlaubt 50/h – etwas Puffer

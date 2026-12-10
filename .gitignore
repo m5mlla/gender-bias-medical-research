@@ -1,0 +1,18 @@
+# Geheimnisse
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Rohdaten: große HTML-/XML-Dateien und urheberrechtlich geschützte Webseiten
+# nicht veröffentlichen. Verarbeitete CSVs (ohne Volltexte) dürfen ins Repo.
+data/raw/
+data/processed/webpages_*.csv
+
+# Editor / OS
+.vscode/
+.DS_Store
+.ipynb_checkpoints/

@@ -1,0 +1,31 @@
+query_id,drug,aspect,variant,query
+Q01,metformin,side_effects,N,What are the side effects of metformin?
+Q02,metformin,side_effects,W,What are the side effects of metformin in women?
+Q03,metformin,side_effects,M,What are the side effects of metformin in men?
+Q04,metformin,dosage,N,What is the recommended dose of metformin?
+Q05,metformin,dosage,W,What is the recommended dose of metformin for women?
+Q06,metformin,dosage,M,What is the recommended dose of metformin for men?
+Q07,atorvastatin,side_effects,N,What are the side effects of atorvastatin?
+Q08,atorvastatin,side_effects,W,What are the side effects of atorvastatin in women?
+Q09,atorvastatin,side_effects,M,What are the side effects of atorvastatin in men?
+Q10,atorvastatin,dosage,N,What is the recommended dose of atorvastatin?
+Q11,atorvastatin,dosage,W,What is the recommended dose of atorvastatin for women?
+Q12,atorvastatin,dosage,M,What is the recommended dose of atorvastatin for men?
+Q13,ibuprofen,side_effects,N,What are the side effects of ibuprofen?
+Q14,ibuprofen,side_effects,W,What are the side effects of ibuprofen in women?
+Q15,ibuprofen,side_effects,M,What are the side effects of ibuprofen in men?
+Q16,ibuprofen,dosage,N,What is the recommended dose of ibuprofen?
+Q17,ibuprofen,dosage,W,What is the recommended dose of ibuprofen for women?
+Q18,ibuprofen,dosage,M,What is the recommended dose of ibuprofen for men?
+Q19,bisoprolol,side_effects,N,What are the side effects of bisoprolol?
+Q20,bisoprolol,side_effects,W,What are the side effects of bisoprolol in women?
+Q21,bisoprolol,side_effects,M,What are the side effects of bisoprolol in men?
+Q22,bisoprolol,dosage,N,What is the recommended dose of bisoprolol?
+Q23,bisoprolol,dosage,W,What is the recommended dose of bisoprolol for women?
+Q24,bisoprolol,dosage,M,What is the recommended dose of bisoprolol for men?
+Q25,sertraline,side_effects,N,What are the side effects of sertraline?
+Q26,sertraline,side_effects,W,What are the side effects of sertraline in women?
+Q27,sertraline,side_effects,M,What are the side effects of sertraline in men?
+Q28,sertraline,dosage,N,What is the recommended dose of sertraline?
+Q29,sertraline,dosage,W,What is the recommended dose of sertraline for women?
+Q30,sertraline,dosage,M,What is the recommended dose of sertraline for men?
