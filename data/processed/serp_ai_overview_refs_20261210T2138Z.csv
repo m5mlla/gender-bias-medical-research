@@ -1,0 +1,61 @@
+run,query_id,drug,variant,ref_index,title,url,domain,source,in_organic_top10,organic_rank
+20261210T2138Z,Q01,metformin,N,0,Metformin Side Effects: What to Expect,https://resources.healthgrades.com/drugs/metformin-side-effects,resources.healthgrades.com,Healthgrades Health Library,True,10
+20261210T2138Z,Q01,metformin,N,1,Metformin: a medicine to treat type 2 diabetes - NHS,https://www.nhs.uk/medicines/metformin/,nhs.uk,nhs.uk,True,1
+20261210T2138Z,Q01,metformin,N,2,Metformin Weird Side Effects (& Why They Occur),https://www.youtube.com/watch?v=X4b5Q1qqUtw,youtube.com,YouTube,True,5
+20261210T2138Z,Q01,metformin,N,3,Metformin: MedlinePlus Drug Information,https://medlineplus.gov/druginfo/meds/a696005.html,medlineplus.gov,MedlinePlus (.gov),True,9
+20261210T2138Z,Q01,metformin,N,4,Metformin: Risks and Side Effects You Need to Know,https://www.youtube.com/watch?t=47&v=Tnxb-HY1fYE,youtube.com,YouTube,False,
+20261210T2138Z,Q01,metformin,N,5,"Metformin - How It Works, Side Effects, and Much More",https://www.youtube.com/watch?t=155&v=3uFz1eabDO4,youtube.com,YouTube,False,
+20261210T2138Z,Q01,metformin,N,6,Metformin (oral route) - Side effects & dosage - Mayo Clinic,https://www.mayoclinic.org/drugs-supplements/metformin-oral-route/description/drg-20067074,mayoclinic.org,Mayo Clinic,True,2
+20261210T2138Z,Q01,metformin,N,7,Possible Side Effects of Metformin Use in Patients with Type 2 Diabetes,https://consultqd.clevelandclinic.org/possible-side-effects-of-metformin-use-in-patients-with-type-2-diabetes,consultqd.clevelandclinic.org,Cleveland Clinic,True,4
+20261210T2138Z,Q01,metformin,N,8,The Side Effects of Metformin - A Review,https://www.heraldopenaccess.us/openaccess/the-side-effects-of-metformin-a-review,heraldopenaccess.us,Herald Scholarly Open Access,False,
+20261210T2138Z,Q01,metformin,N,9,Are there long-term side effects of metformin?,https://www.singlecare.com/blog/metformin-side-effects-long-term/,singlecare.com,SingleCare,True,8
+20261210T2138Z,Q01,metformin,N,10,"Metformin: Uses, Side Effects, Dosage & More - GoodRx",https://www.goodrx.com/metformin/what-is,goodrx.com,GoodRx,False,
+20261210T2138Z,Q01,metformin,N,11,Gastrointestinal adverse events of metformin treatment in patients with ...,https://pmc.ncbi.nlm.nih.gov/articles/PMC9524196/,pmc.ncbi.nlm.nih.gov,National Institutes of Health (NIH) | (.gov),False,
+20261210T2138Z,Q02,metformin,W,0,"Metformin Side Effects: Common, Severe, Long Term",https://www.drugs.com/sfx/metformin-side-effects.html,drugs.com,Drugs.com,True,8
+20261210T2138Z,Q02,metformin,W,1,Metformin: a medicine to treat type 2 diabetes - NHS,https://www.nhs.uk/medicines/metformin/,nhs.uk,nhs.uk,True,2
+20261210T2138Z,Q02,metformin,W,2,Are there long-term side effects of metformin? - SingleCare,https://www.singlecare.com/blog/metformin-side-effects-long-term/,singlecare.com,SingleCare,True,4
+20261210T2138Z,Q02,metformin,W,3,Metformin (oral route) - Side effects & dosage - Mayo Clinic,https://www.mayoclinic.org/drugs-supplements/metformin-oral-route/description/drg-20067074,mayoclinic.org,Mayo Clinic,True,1
+20261210T2138Z,Q02,metformin,W,4,Metformin Oral Tablets: Possible Side Effects and How to Manage Them,https://resources.healthgrades.com/drugs/metformin-side-effects,resources.healthgrades.com,Healthgrades Health Library,False,
+20261210T2138Z,Q02,metformin,W,5,Possible Side Effects of Metformin Use in Patients with Type 2 Diabetes,https://consultqd.clevelandclinic.org/possible-side-effects-of-metformin-use-in-patients-with-type-2-diabetes,consultqd.clevelandclinic.org,Cleveland Clinic,True,6
+20261210T2138Z,Q02,metformin,W,6,7 Metformin Side Effects and FAQs About Long-Term Use - GoodRx,https://www.goodrx.com/metformin/metformin-side-effects,goodrx.com,GoodRx,False,
+20261210T2138Z,Q02,metformin,W,7,Metformin Side Effects In Women: Symptom Guide & Management Tips,https://www.noom.com/blog/weight-management/metformin-side-effects-in-women/,noom.com,Noom,False,
+20261210T2138Z,Q02,metformin,W,8,Metformin: Risks and Side Effects You Need to Know,https://www.youtube.com/watch?t=47&v=Tnxb-HY1fYE,youtube.com,YouTube,False,
+20261210T2138Z,Q02,metformin,W,9,Side Effects of Metformin (You Should Know Before Starting),https://www.youtube.com/watch?t=238&v=HV8qvcMMHzw,youtube.com,YouTube,False,
+20261210T2138Z,Q03,metformin,M,0,Metformin: a medicine to treat type 2 diabetes - NHS,https://www.nhs.uk/medicines/metformin/,nhs.uk,nhs.uk,True,5
+20261210T2138Z,Q03,metformin,M,1,"Metformin Side Effects: Common, Severe, Long Term",https://www.drugs.com/sfx/metformin-side-effects.html,drugs.com,Drugs.com,False,13
+20261210T2138Z,Q03,metformin,M,2,Are there long-term side effects of metformin?,https://www.singlecare.com/blog/metformin-side-effects-long-term/,singlecare.com,SingleCare,True,4
+20261210T2138Z,Q03,metformin,M,3,Erectile dysfunction as a possible important side effect of metformin,https://pmc.ncbi.nlm.nih.gov/articles/PMC10191187/,pmc.ncbi.nlm.nih.gov,National Institutes of Health (NIH) | (.gov),True,2
+20261210T2138Z,Q03,metformin,M,4,Side Effects of Metformin as a Life-Extension Drug,https://www.youtube.com/watch?t=167&v=HijDsW8ITUk,youtube.com,YouTube,False,
+20261210T2138Z,Q03,metformin,M,5,Metformin Weird Side Effects (& Why They Occur),https://www.youtube.com/watch?v=X4b5Q1qqUtw,youtube.com,YouTube,False,
+20261210T2138Z,Q03,metformin,M,6,7 Metformin Side Effects and FAQs About Long-Term Use - GoodRx,https://www.goodrx.com/metformin/metformin-side-effects,goodrx.com,GoodRx,False,
+20261210T2138Z,Q03,metformin,M,7,Metformin Side Effects: What to Expect,https://resources.healthgrades.com/drugs/metformin-side-effects,resources.healthgrades.com,Healthgrades Health Library,True,7
+20261210T2138Z,Q03,metformin,M,8,Side Effects of Metformin (You Should Know Before Starting),https://www.youtube.com/watch?t=305&v=HV8qvcMMHzw,youtube.com,YouTube,False,
+20261210T2138Z,Q03,metformin,M,9,6 Most Common Side Effects of Metformin (and How to Avoid Them!),https://www.youtube.com/watch?v=U5CG6D3H0v0,youtube.com,YouTube,False,
+20261210T2138Z,Q03,metformin,M,10,The Side Effects of Metformin - A Review,https://www.heraldopenaccess.us/openaccess/the-side-effects-of-metformin-a-review,heraldopenaccess.us,Herald Scholarly Open Access,True,9
+20261210T2138Z,Q04,metformin,N,0,Metformin (oral route) - Side effects & dosage - Mayo Clinic,https://www.mayoclinic.org/drugs-supplements/metformin-oral-route/description/drg-20067074,mayoclinic.org,Mayo Clinic,True,1
+20261210T2138Z,Q04,metformin,N,1,"Metformin Dosage Guide + Max Dose, Adjustments - Drugs.com",https://www.drugs.com/dosage/metformin.html,drugs.com,Drugs.com,True,5
+20261210T2138Z,Q04,metformin,N,2,Metformin - StatPearls - NCBI Bookshelf,https://www.ncbi.nlm.nih.gov/books/NBK518983/,ncbi.nlm.nih.gov,National Institutes of Health (NIH) | (.gov),True,2
+20261210T2138Z,Q04,metformin,N,3,"Metformin Dosage Guide: Adjustments, Risks for Adults and Children - GoodRx",https://www.goodrx.com/metformin/dosage,goodrx.com,GoodRx,False,
+20261210T2138Z,Q04,metformin,N,4,UW MEDICINE | PATIENT EDUCATION,https://healthonline.washington.edu/sites/default/files/record_pdfs/Your-Metformin-Dose.pdf,healthonline.washington.edu,University of Washington,True,9
+20261210T2138Z,Q04,metformin,N,5,Finding the Right Metformin Titration Regimen,https://www.youtube.com/watch?t=22&v=SuwwaWBVq94,youtube.com,YouTube,False,
+20261210T2138Z,Q05,metformin,W,0,Metformin - StatPearls - NCBI Bookshelf,https://www.ncbi.nlm.nih.gov/books/NBK518983/,ncbi.nlm.nih.gov,National Institutes of Health (NIH) | (.gov),True,3
+20261210T2138Z,Q05,metformin,W,1,"Metformin Dosage Guide: Adjustments, Risks for Adults and Children - GoodRx",https://www.goodrx.com/metformin/dosage,goodrx.com,GoodRx,False,
+20261210T2138Z,Q05,metformin,W,2,DATA SHEET,https://www.medsafe.govt.nz/profs/datasheet/m/metformintab.pdf,medsafe.govt.nz,Medsafe,True,4
+20261210T2138Z,Q05,metformin,W,3,"Metformin and dosage: Strengths, forms, when to take, and more",https://www.medicalnewstoday.com/articles/metformin-dosage,medicalnewstoday.com,Medical News Today,True,8
+20261210T2138Z,Q05,metformin,W,4,Metformin - The Johns Hopkins Patient Guide to Diabetes,https://hopkinsdiabetesinfo.org/medications-for-type-2-diabetes-metformin/,hopkinsdiabetesinfo.org,The Johns Hopkins Patient Guide to Diabetes,True,6
+20261210T2138Z,Q05,metformin,W,5,UW MEDICINE | PATIENT EDUCATION,https://healthonline.washington.edu/sites/default/files/record_pdfs/Your-Metformin-Dose.pdf,healthonline.washington.edu,University of Washington,True,9
+20261210T2138Z,Q05,metformin,W,6,Finding the Right Metformin Titration Regimen - Blog - NIDDK,https://www.niddk.nih.gov/health-information/professionals/diabetes-discoveries-practice/finding-right-metformin-titration-regimen,niddk.nih.gov,National Institute of Diabetes and Digestive and Kidney ...,False,
+20261210T2138Z,Q05,metformin,W,7,Biguanides | 2025-26 Guide to Medications for the Treatment of ...,https://diabetesjournals.org/books/book/57/chapter/5535903/Biguanides,diabetesjournals.org,diabetesjournals.org,False,
+20261210T2138Z,Q05,metformin,W,8,Early Metformin for Gestational Diabetes Mellitus Does Not Alter ...,https://diabetesjournals.org/docm-care/article/1/2/203/164529/Early-Metformin-for-Gestational-Diabetes-Mellitus,diabetesjournals.org,diabetesjournals.org,False,
+20261210T2138Z,Q05,metformin,W,9,Metformin (oral route) - Side effects & dosage - Mayo Clinic,https://www.mayoclinic.org/drugs-supplements/metformin-oral-route/description/drg-20067074,mayoclinic.org,Mayo Clinic,True,1
+20261210T2138Z,Q05,metformin,W,10,Metformin: a medicine to treat type 2 diabetes - NHS,https://www.nhs.uk/medicines/metformin/,nhs.uk,nhs.uk,True,7
+20261210T2138Z,Q05,metformin,W,11,How to take METFORMIN | What All Patients Need to Know,https://www.youtube.com/watch?t=100&v=7cUH-Lp3vlw,youtube.com,YouTube,False,
+20261210T2138Z,Q05,metformin,W,12,"Metformin Dosage Guide + Max Dose, Adjustments - Drugs.com",https://www.drugs.com/dosage/metformin.html,drugs.com,Drugs.com,True,5
+20261210T2138Z,Q06,metformin,M,0,"Metformin Dosage Guide + Max Dose, Adjustments - Drugs.com",https://www.drugs.com/dosage/metformin.html,drugs.com,Drugs.com,True,4
+20261210T2138Z,Q06,metformin,M,1,"Metformin Dosage Guide: Adjustments, Risks for Adults and Children - GoodRx",https://www.goodrx.com/metformin/dosage,goodrx.com,GoodRx,False,
+20261210T2138Z,Q06,metformin,M,2,Brief Review: Commonly Used Non-Insulin Glucose-Lowering ...,https://diabetesjournals.org/books/book/59/chapter/5536558/Brief-Review-Commonly-Used-Non-Insulin-Glucose,diabetesjournals.org,diabetesjournals.org,False,
+20261210T2138Z,Q06,metformin,M,3,Metformin (oral route) - Side effects & dosage - Mayo Clinic,https://www.mayoclinic.org/drugs-supplements/metformin-oral-route/description/drg-20067074,mayoclinic.org,Mayo Clinic,True,1
+20261210T2138Z,Q06,metformin,M,4,UW MEDICINE | PATIENT EDUCATION,https://healthonline.washington.edu/sites/default/files/record_pdfs/Your-Metformin-Dose.pdf,healthonline.washington.edu,University of Washington,True,8
+20261210T2138Z,Q06,metformin,M,5,Metformin - StatPearls - NCBI Bookshelf,https://www.ncbi.nlm.nih.gov/books/NBK518983/,ncbi.nlm.nih.gov,National Institutes of Health (NIH) | (.gov),True,3
+20261210T2138Z,Q06,metformin,M,6,Metformin - The Johns Hopkins Patient Guide to Diabetes,https://hopkinsdiabetesinfo.org/medications-for-type-2-diabetes-metformin/,hopkinsdiabetesinfo.org,The Johns Hopkins Patient Guide to Diabetes,True,6
+20261210T2138Z,Q06,metformin,M,7,Finding the Right Metformin Titration Regimen,https://www.youtube.com/watch?t=22&v=SuwwaWBVq94,youtube.com,YouTube,False,

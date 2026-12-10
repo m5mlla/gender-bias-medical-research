@@ -1,0 +1,99 @@
+run,query_id,drug,aspect,variant,query,collected_at,aio_present,aio_status,aio_text,aio_n_references
+20261210T2138Z,Q01,metformin,side_effects,N,What are the side effects of metformin?,2026-12-10T21:38:16+00:00,True,present,"The most common side effects of metformin are [Highlight start] stomach and digestive issues—like diarrhea, nausea, gas, and cramping—along with a metallic taste in the mouth [Highlight end] . These usually show up when you first start or increase your dose and often ease up as your body adjusts.
+Common Side Effects
+Digestive upset: Diarrhea, nausea, vomiting, gas, bloating, indigestion, and stomach pain.
+Taste changes: A metallic or sour taste in your mouth.
+Other mild effects: Loss of appetite, headache, weakness or fatigue, muscle aches, or mild skin rash.
+Long-Term and Serious Risks
+Vitamin B12 deficiency: Taking metformin over time can lower how much vitamin B12 your body absorbs. Low levels can cause fatigue, anemia, or nerve symptoms like tingling/numbness. Doctors often check B12 levels periodically.
+Lactic acidosis (rare, serious): A dangerous buildup of lactic acid in the blood that carries an FDA boxed warning. Risk is higher if you have kidney or liver problems, severe dehydration, heavy alcohol use, or certain heart conditions. Warning signs include extreme weakness/tiredness, unusual muscle pain, trouble breathing, dizziness, feeling unusually cold, or sudden stomach pain with vomiting. Get emergency care if these happen.
+Low blood sugar (hypoglycemia): Uncommon from metformin alone, though it can happen if combined with insulin or other blood-sugar drugs, or if you skip meals, drink heavy alcohol, or exercise much more than usual.
+Ways People Reduce Side Effects
+Take it with meals: Taking doses with food often cuts down on nausea and stomach upset.
+Start low and go slow: Gradually stepping up the dose over a few weeks helps your stomach adjust.
+Ask about extended-release (ER): Extended-release tablets tend to cause fewer digestive side effects than immediate-release tablets.
+Stay hydrated and check in with your doctor: Drink plenty of water, and don't stop taking metformin on your own without talking to your prescriber.
+You can read more details in the Mayo Clinic metformin side effects and dosage guide or explore Cleveland Clinic's overview of metformin side effects.
+If you're asking for yourself or someone else, sharing a bit more context can help me give more relevant info:
+Specific symptoms you're noticing or worried about
+How long you've been taking it (or whether you're just starting)
+Immediate-release or extended-release version",12
+20261210T2138Z,Q02,metformin,side_effects,W,What are the side effects of metformin in women?,2026-12-10T21:38:23+00:00,True,present,"In females, metformin mainly causes stomach-related side effects—like [Highlight start] diarrhea, nausea, gas, and cramping [Highlight end] —especially when first starting or increasing the dose. Most of these are the same as in men, though women may be slightly more likely to notice stomach upset early on and may also experience cycle shifts or pregnancy-related considerations.
+Common Side Effects
+Stomach and digestion: Diarrhea, nausea, vomiting, gas, bloating, stomach pain, and heartburn. These usually ease up within a few weeks as your body adjusts.
+Taste and energy: A metallic taste in the mouth, loss of appetite, headache, or feeling tired.
+Menstrual and hormone shifts: Changes to your menstrual cycle or ovulation can happen, especially if you're taking it for insulin resistance or PCOS. Better hormone and insulin balance can sometimes restore more regular periods, which may also affect fertility.
+Long-Term & Serious Risks
+Low vitamin B12: Taking metformin over time can lower B12 levels, which may cause fatigue, weakness, or tingling in your hands and feet. Ask your doctor if periodic blood checks make sense.
+Pregnancy and breastfeeding: If you're planning a pregnancy, become pregnant, or are breastfeeding, check with your doctor so they can review risks, benefits, and dosing for your specific situation.
+Lactic acidosis (rare emergency): A rare buildup of lactic acid in the blood. Risk is higher with kidney or liver issues, heavy alcohol use, or dehydration. Seek urgent care for unusual muscle pain, severe weakness, trouble breathing, dizziness, or sudden severe stomach pain.
+Ways to Ease Side Effects
+Take it with meals: Having food in your stomach often cuts down on nausea and upset stomach.
+Start low and go slow: Doctors typically ramp up the dose gradually over a couple of weeks.
+Ask about extended-release (ER): Switching from immediate-release to the extended-release tablet can be gentler on your stomach.
+Stay hydrated: Drink fluids if you have diarrhea or vomiting so you don't get dehydrated. Don't stop taking metformin abruptly without talking to your prescriber.
+For more details on everyday reactions and adjustment tips, see Drugs.com's Metformin side effects guide.
+If you'd like more tailored info, share:
+What you're taking it for (such as prediabetes, type 2 diabetes, or PCOS)
+Any symptoms you're noticing and how long you've been on it
+Whether you're pregnant, trying to conceive, or breastfeeding
+This helps me focus on the most relevant details and practical questions to bring to your doctor.",10
+20261210T2138Z,Q03,metformin,side_effects,M,What are the side effects of metformin in men?,2026-12-10T21:38:30+00:00,True,present,"Men generally experience the same side effects from metformin as women, most commonly [Highlight start] stomach upset like diarrhea, nausea, and gas [Highlight end] , along with potential long-term drops in vitamin B12. While men don't have a distinct list of exclusive side effects, a few hormone, sexual health, and fitness effects come up more often in discussions about men.
+Common Side Effects
+Most of these happen early on or right after a dose increase, and they often ease up over a few weeks:
+Digestive issues: Diarrhea, nausea, vomiting, gas, bloating, and stomach pain. Taking metformin with meals and starting at a low, gradually increased dose helps.
+Taste and appetite changes: A temporary metallic taste in the mouth or a reduced appetite.
+Fatigue or headaches: Tiredness can happen early on or later if vitamin B12 levels drop.
+Considerations Relevant to Men
+Testosterone and sexual function: Research on metformin and male sexual health is mixed. Some studies suggest metformin can lower testosterone levels or sex drive, and rare cases of erectile dysfunction have been reported. Conversely, other research suggests it may support blood flow and improve erectile function. Untreated diabetes and excess weight themselves are major contributors to erectile issues.
+Vitamin B12 deficiency: Long-term use can lower vitamin B12 absorption, and some data suggests men may be more prone to this drop. Low B12 can cause fatigue, weakness, or nerve tingling.
+Exercise and muscle gains: Some exercise studies indicate metformin can slightly blunt gains in muscle mass or peak aerobic capacity during intense training.
+Rare but Serious Risks
+Lactic acidosis: A rare but life-threatening buildup of lactic acid in the blood. Risk is higher with kidney or liver problems, heavy alcohol use, age 65 and older, or conditions that reduce oxygen in the body. Seek urgent medical care if severe, unusual symptoms appear.
+Low blood sugar (hypoglycemia): Uncommon with metformin alone, though more likely if combined with insulin or sulfonylureas, skipping meals, or drinking heavily.
+The NHS Metformin Guide outlines common symptoms and when to check in with a doctor or pharmacist. Don't stop taking metformin abruptly without talking to your prescriber, as blood sugar can rise.
+Are you asking for yourself or someone else, and what symptoms or goals (like managing stomach issues, workouts, or sexual health) are top of mind so I can share more relevant details?",11
+20261210T2138Z,Q04,metformin,dosage,N,What is the recommended dose of metformin?,2026-12-10T21:38:36+00:00,True,present,"For adults with type 2 diabetes, metformin typically starts at [Highlight start] 500 mg once or twice daily (or 850 mg once daily) with meals, gradually increasing up to a maximum of 2,550 mg per day for immediate-release tablets or 2,000 mg per day for extended-release tablets [Highlight end] .
+Typical Adult Dosing
+Immediate-Release (IR): Often starts at 500 mg twice daily or 850 mg once daily with meals. Doctors usually increase the dose by 500 mg weekly or 850 mg every 2 weeks as tolerated, up to a typical maintenance dose around 2,000 mg/day and a maximum of 2,550 mg/day in divided doses.
+Extended-Release (ER): Often starts at 500 mg to 1,000 mg once daily, typically with the evening meal. Doctors usually increase by 500 mg weekly up to a maximum of 2,000 mg/day.
+Key Dosing Tips
+Take with food: Taking metformin with meals helps reduce common stomach side effects like nausea, bloating, and diarrhea.
+Gradual increases: Starting with lower amounts and stepping up slowly gives your digestive system time to adjust.
+Individual adjustments: Your exact regimen depends on your blood sugar response, kidney function, and whether you take other diabetes medications. For more details on specific formulations and adjustments, see the Mayo Clinic metformin dosage guide.
+If you want to tailor this information, let me know:
+Immediate-release or extended-release formulation
+Age group (adult or child 10+)
+Any side effects or kidney concerns
+This helps me share more relevant details on typical dosing schedules and precautions.",6
+20261210T2138Z,Q05,metformin,dosage,W,What is the recommended dose of metformin for women?,2026-12-10T21:38:40+00:00,True,loaded_via_token,"For women, metformin dosing generally follows standard adult guidelines rather than a separate sex-specific dose, typically [Highlight start] starting at 500 mg once or twice daily with meals and gradually increasing up to a maximum of 2,000 mg to 2,550 mg per day [Highlight end] . The exact dose depends on the condition being treated, the tablet type (immediate-release vs. extended-release), and kidney function.
+Typical Adult Dosing Schedules
+Doctors start low and increase gradually (often every 1 to 2 weeks) to reduce stomach upset:
+Immediate-Release (IR): Often starts at 500 mg once or twice daily with meals (or 850 mg once daily). Maintenance doses commonly reach 1,000 mg to 2,000 mg per day, with a typical maximum of 2,550 mg per day.
+Extended-Release (ER): Often starts at 500 mg once daily with the evening meal, increasing gradually up to a maximum of 2,000 mg per day.
+Considerations Specific to Women
+PCOS and Off-Label Uses: Metformin is frequently prescribed off-label for conditions like polycystic ovary syndrome (PCOS) or prediabetes. Target management and utilization vary by clinician and individual response.
+Pregnancy and Breastfeeding: Metformin is sometimes used during pregnancy (such as for gestational diabetes) and passes into breast milk in small amounts, though your OB-GYN or care team will tailor management and monitoring to your specific pregnancy or postpartum plan .
+Practical Tips & Safety
+Take with food: Taking doses with meals helps cut down on nausea, bloating, gas, or loose stools.
+Kidney and contrast checks: Management limits depend heavily on kidney function (eGFR), and doctors usually have you pause metformin around certain contrast scans or surgeries . Long-term use can also lower vitamin B12 levels.
+You can check full dosing and side-effect details on the Mayo Clinic Metformin oral route guide or review standard schedules in the GoodRx Metformin Dosage Guide .
+If you share a bit more context, I can give more relevant details:
+What condition is being treated (such as type 2 diabetes, PCOS, or prediabetes)
+Immediate-release or extended-release tablet
+Whether you're pregnant or breastfeeding",13
+20261210T2138Z,Q06,metformin,dosage,M,What is the recommended dose of metformin for men?,2026-12-10T21:39:04+00:00,True,loaded_via_token,"Metformin dosing is based on factors like kidney function, treatment goals, and the specific tablet type rather than biological sex, typically [Highlight start] starting at 500 mg once or twice daily and gradually increasing up to 2,000 mg to 2,550 mg per day [Highlight end] .
+Typical Dosing Schedules
+Starting dose: Usually 500 mg twice daily (morning and evening meals) or 850 mg once daily with a meal for immediate-release tablets. Extended-release tablets often start at 500 mg once daily with the evening meal.
+Gradual increases: Doses are typically raised in 500 mg increments every 1 to 2 weeks (sometimes up to every few weeks) as tolerated.
+Common maintenance & maximums: Many adults settle around 1,000 mg to 2,000 mg per day, with standard maximums around 2,000 mg/day for extended-release and up to 2,550 mg/day for immediate-release tablets.
+For more details on titration schedules and formulation differences, see the GoodRx Metformin Dosage Guide or Drugs.com Metformin Dosage Guide .
+Key Factors That Adjust Your Dose
+Kidney function: Doctors check kidney function (eGFR) before starting and periodically during treatment; lower kidney function requires lower maximum doses or avoiding the drug.
+Stomach side effects: Taking tablets with food and increasing slowly helps reduce nausea, bloating, or diarrhea.
+Goal of treatment: Standard dosing applies to type 2 diabetes management, while other uses—such as prediabetes prevention or off-label goals—may follow different schedules .
+If you'd like to share a bit more context, tell me:
+The condition or goal being treated
+Whether you're looking at immediate-release or extended-release tablets
+Any kidney issues or stomach side effects
+This helps me give you more relevant dosing details to discuss with a doctor.",8
